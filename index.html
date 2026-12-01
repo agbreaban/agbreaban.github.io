@@ -1,250 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-   <head>
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-      <title>Your Name | Academic Website</title>
-      <meta name="description" content="Research, publications, and contact information for Your Name.">
-      <!-- CSS elements -->
-      <link href="css/styles_navbar.css" rel="stylesheet" />
-      <link rel="stylesheet" type="text/css" href="css/custom.css">
-      <style>
-         @media (min-width: 1200px) {
-            .container {
-               max-width: 980px;
-            }
-         }
-
-         .profile-links {
-            margin-top: 1.5rem;
-            width: 260px;
-            max-width: 100%;
-            font-size: 1rem;
-            line-height: 1.5;
-            text-align: left;
-         }
-
-         .profile-link-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            column-gap: 0.9rem;
-            row-gap: 0.25rem;
-         }
-
-         .profile-link {
-            display: inline-grid;
-            grid-template-columns: 1.25rem auto;
-            align-items: center;
-            gap: 0.35rem;
-            white-space: nowrap;
-         }
-
-         .profile-link .link-icon {
-            width: 1.25rem;
-            text-align: center;
-         }
-
-         .profile-affiliations {
-            margin-top: 0.45rem;
-         }
-
-         .profile-photo {
-            width: 260px;
-            height: auto;
-            max-width: 100%;
-         }
-
-         @media (max-width: 991.98px) {
-            .profile-intro {
-               margin-top: 1.5rem;
-            }
-         }
-
-         @media (min-width: 992px) {
-            .profile-intro-row {
-               display: grid;
-               grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
-               grid-template-rows: auto auto;
-               column-gap: 3.5rem;
-               align-items: stretch;
-            }
-
-            .profile-intro {
-               grid-column: 2;
-               grid-row: 1;
-               max-width: none;
-               padding-left: 0 !important;
-               padding-right: 15px !important;
-            }
-
-            .profile-photo-frame {
-               grid-column: 1;
-               grid-row: 1;
-               align-self: stretch;
-               padding-left: 15px !important;
-               padding-right: 0 !important;
-            }
-
-            .profile-photo {
-               width: 100%;
-               height: 100%;
-               max-width: 260px;
-               object-fit: cover;
-               object-position: center;
-               display: block;
-            }
-
-            .profile-links {
-               grid-column: 1;
-               grid-row: 2;
-               width: 260px;
-               max-width: none;
-               justify-self: center;
-               transform: translateX(1.5rem);
-            }
-         }
-
-      </style>
-   </head>
-   <body id="page-top">
-      <div id="content">
-         <div class="container">
-            <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top" id="mainNav">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adriana Breaban</title>
+  <meta name="description" content="Home | Adriana Breaban, Erasmus University Rotterdam">
+  <link rel="stylesheet" href="css/styles_navbar.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body id="page-top">
+  <div id="content">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top" id="mainNav">
                <div class="container px-3">
-                   <a class="navbar-brand" href="#page-top"><span class="site-title">Your Name</span></a>
+                   <a class="navbar-brand" href="#page-top"><span class="site-title">Adriana Breaban</span></a>
                    <button class="navbar-toggler" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
                    <div class="collapse navbar-collapse" id="navbarResponsive">
                        <ul class="navbar-nav ms-auto">
-                           <li class="nav-item"><a class="nav-link" href="#WP">Working Papers</a></li>
-                           <li class="nav-separator" aria-hidden="true">|</li>
-                           <li class="nav-item"><a class="nav-link" href="#Publications">Publications</a></li>
-                           <li class="nav-separator" aria-hidden="true">|</li>
-                           <li class="nav-item"><a class="nav-link" href="#Policy">Policy</a></li>
-                           <li class="nav-separator" aria-hidden="true">|</li>
-                           <li class="nav-item"><a class="nav-link" href="#Conferences">Conferences</a></li>
-                           <li class="nav-separator" aria-hidden="true">|</li>
-                           <li class="nav-item"><a class="nav-link" href="cv.pdf" target="_blank" rel="noopener noreferrer">CV <span class="link-icon" aria-hidden="true">&#9640;</span></a></li>
-                       </ul>
+<li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="curriculum-vitae.html">Curriculum Vitae</a></li>
+<li class="nav-item"><a class="nav-link" href="research.html">Research</a></li>
+<li class="nav-item"><a class="nav-link" href="teaching.html">Teaching</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+</ul>
                    </div>
                </div>
            </nav>
-
-            <header class="profile-header">
-               <div class="row justify-content-between profile-intro-row">
-                  <div class="col-lg-auto d-flex justify-content-center justify-content-lg-start profile-photo-frame order-lg-1">
-                     <img class="profile-photo" src="images/profile-placeholder.png" alt="Profile photo placeholder" width="480" height="640">
-                  </div>
-                  <div class="col-lg px-3 profile-intro order-lg-2" style="text-align: justify;">
-                     <p>Welcome! I'm Your Name, a [job title] in the [department] at [university]. I received my PhD from [university].</p>
-                     <p>My research focuses on [research fields]. Here you can find my working papers, publications, and other academic activities.</p>
-                  </div>
-                  <div class="col-lg-auto profile-links order-lg-3">
-                     <div>
-                        <a class="profile-link" href="cv.pdf"><span class="link-icon" aria-hidden="true">&#9640;</span><span>CV</span></a>
-                     </div>
-                     <div>
-                        <a class="profile-link" href="mailto:your.name@example.com"><span class="link-icon" aria-hidden="true">&#9993;</span><span>your.name@example.com</span></a>
-                     </div>
-                     <div class="profile-link-grid">
-                        <a class="profile-link" href="https://example.com/scholar"><span class="link-icon" aria-hidden="true">&#8599;</span><span>Google Scholar</span></a>
-                        <a class="profile-link" href="https://example.com/linkedin"><span class="link-icon" aria-hidden="true">&#8599;</span><span>LinkedIn</span></a>
-                     </div>
-                  </div>
-               </div>
-            </header>
-
-            <main>
-            <section id="WP">
-               <hr class="my-3">
-               <details class="research-disclosure" open>
-                  <summary><h4 class="section">Working Papers</h4><span class="section-chevron" aria-hidden="true"></span></summary>
-                  <div class="row">
-                     <div class="col-md">
-                        <p class="p_title_p paper-title"><b>Working Paper Title</b> | with Coauthor Name</p>
-                        <p class="p_title_p"><i>Working paper</i></p>
-                        <p class="p_abstract_p">
-                           <button class="showAbstract" type="button" aria-expanded="false" aria-controls="abstract-working-paper">Abstract</button>
-                           | <a href="papers/working-paper.pdf">Download PDF <span class="link-icon" aria-hidden="true">&#9640;</span></a>
-                        </p>
-                        <div class="px-4 collapse card info" id="abstract-working-paper">
-                           <p class="text-justify">Summarize your research question, how you studied it, and what you found.</p>
-                        </div>
-                     </div>
-                  </div>
-               </details>
-            </section>
-
-            <section id="Publications">
-               <hr class="my-3">
-               <details class="research-disclosure" open>
-                  <summary><h4 class="section">Publications</h4><span class="section-chevron" aria-hidden="true"></span></summary>
-                  <div class="row">
-                     <div class="col-md">
-                        <p class="p_title_p paper-title"><b>Publication Title</b> | with Coauthor Name</p>
-                        <p class="p_title_p"><i>Journal Name, Year</i></p>
-                        <p class="p_abstract_p">
-                           <button class="showAbstract" type="button" aria-expanded="false" aria-controls="abstract-publication">Abstract</button> | <a href="https://example.com/publication">Published version <span class="link-icon" aria-hidden="true">&#8599;</span></a>
-                           | <a href="papers/publication.pdf">Download PDF <span class="link-icon" aria-hidden="true">&#9640;</span></a>
-                        </p>
-                        <div class="px-4 collapse card info" id="abstract-publication">
-                           <p class="text-justify">Add the abstract of your published paper here.</p>
-                        </div>
-                     </div>
-                  </div>
-               </details>
-            </section>
-
-            <section id="Policy">
-               <hr class="my-3">
-               <details class="research-disclosure" open>
-                  <summary><h4 class="section">Policy</h4><span class="section-chevron" aria-hidden="true"></span></summary>
-                  <div class="row">
-                     <div class="col-md">
-                        <p class="p_title_p paper-title"><b>Policy Brief Title</b> | with Coauthor Name</p>
-                        <p class="p_title_p"><i>Publisher Name, Year</i></p>
-                        <p class="p_abstract_p">
-                           <button class="showAbstract" type="button" aria-expanded="false" aria-controls="abstract-policy-brief">Abstract</button>
-                           | <a href="papers/policy-brief.pdf">Download PDF <span class="link-icon" aria-hidden="true">&#9640;</span></a>
-                        </p>
-                        <div class="px-4 collapse card info" id="abstract-policy-brief">
-                           <p class="text-justify">Describe the policy question and the main findings of the brief.</p>
-                        </div>
-                     </div>
-                  </div>
-               </details>
-            </section>
-
-            <section id="Conferences">
-               <hr class="my-3">
-               <details class="research-disclosure" open>
-                  <summary><h4 class="section">Conference Organization</h4><span class="section-chevron" aria-hidden="true"></span></summary>
-                  <div class="row">
-                     <div class="col-md">
-                        <h5 class="section">Upcoming Conferences</h5>
-                        <p class="p_title_p paper-title"><b>Month Day, Year</b> | Conference Name | Host Institution | <a class="n_link" href="https://example.com/conference">Website <span class="link-icon" aria-hidden="true">&#8599;</span></a></p>
-                        <h5 class="section">Past Conferences</h5>
-                        <p class="p_title_p paper-title"><b>Year</b> | Workshop Name | Host Institution</p>
-                     </div>
-                  </div>
-               </details>
-            </section>
-            </main>
-         </div>
-
-         <footer class="site-footer">
+    <main class="container migration-content">
+      <div class="migration-profile">
+  <a href="images/phs-2895_orig.jpg"><img src="images/phs-2895_orig.jpg" alt="Adriana Breaban" width="1200" height="799"></a>
+  <div>
+    <h1>Adriana Breaban</h1>
+    <p>Assistant Professor<br />Erasmus University of Rotterdam<br /><a href="mailto:breaban@ese.eur.nl">breaban@ese.eur.nl</a><br /><br /><a href="https://econlab.arizona.edu/">Economic Science Lab</a><br /><a href="http://lee.uji.es/">Laboratori d&acute;Economia Experimental (LEE)</a></p>
+    <a href="cv.pdf">Download CV</a>
+  </div>
+</div>
+    </main>
+    <footer class="site-footer">
             <div class="container footer-inner">
                <div>
-                  <strong>Your Name</strong><br>
-                  <span>Your Institution</span>
+                  <strong>Adriana Breaban</strong><br>
+                  <span>Erasmus University Rotterdam</span>
                </div>
                <div class="footer-links">
-                  <a href="mailto:your.name@example.com">Email</a>
+                  <a href="mailto:breaban@ese.eur.nl">Email</a>
                   <a href="cv.pdf">CV</a>
                   <a href="#page-top">Top</a>
                </div>
             </div>
          </footer>
-      </div>
-      <script src="js/scripts.js"></script>
-   </body>
+  </div>
+  <script src="js/scripts.js"></script>
+</body>
 </html>
